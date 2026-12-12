@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Coffee Cove</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="TheCoffeeCove.css">
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <div class="header-tag">Open Daily · 10AM – 12AM</div>
+      <h1 class="header-title">The Coffee <span>Cove</span></h1>
+      <p class="header-sub">Davao City, SK Complex, 2nd Floor</p>
+      <p class="header-handle">@thecoffeecoveph</p>
+    </div>
+  </header>
+
+  <main id="dashboard">
+
+    <div class="dash-tabs">
+      <button class="dash-tab active" onclick="filter('all', this)">All</button>
+      <button class="dash-tab" onclick="filter('drinks', this)">☕ Drinks</button>
+      <button class="dash-tab" onclick="filter('special', this)">✨ Specials</button>
+      <button class="dash-tab" onclick="filter('food', this)">🍽 Food</button>
+      <button class="dash-tab" onclick="filter('gallery', this)">🖼 Gallery</button>
+    </div>
+
+    <div class="dash-grid" id="dashGrid">
+
+      <div class="dash-card" data-cat="drinks">
+        <div class="card-img-wrap">
+          <img src="src/drink_1.jpg" alt="Salted Caramel Frappe">
+        </div>
+        <div class="card-body">
+          <h3>Salted Caramel Frappe</h3>
+          <p>Rich espresso blended with salted caramel, topped with whipped cream and a golden caramel drizzle.</p>
+          <div class="card-tag-row">
+            <span class="card-tag">Cold</span>
+            <span class="card-tag">Sweet</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="dash-card" data-cat="drinks">
+        <div class="card-img-wrap">
+          <img src="src/drink_2.jpg" alt="Iced Matcha Latte">
+        </div>
+        <div class="card-body">
+          <h3>Iced Matcha Latte</h3>
+          <p>Ceremonial-grade matcha swirled into cold milk — earthy, smooth, and beautifully layered.</p>
+          <div class="card-tag-row">
+            <span class="card-tag">Cold</span>
+            <span class="card-tag">Earthy</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="dash-card" data-cat="drinks">
+        <div class="card-img-wrap">
+          <img src="src/drink_3.jpg" alt="Vanilla Cold Brew">
+        </div>
+        <div class="card-body">
+          <h3>Vanilla Cold Brew</h3>
+          <p>Smooth cold brew poured over creamy vanilla milk — bold coffee, mellow sweetness.</p>
+          <div class="card-tag-row">
+            <span class="card-tag">Cold</span>
+            <span class="card-tag">Bold</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="dash-card" data-cat="drinks">
+        <div class="card-img-wrap">
+          <img src="src/drink_4.jpg" alt="Creme Brulee Latte">
+        </div>
+        <div class="card-body">
+          <h3>Crème Brûlée Latte</h3>
+          <p>Iced latte crowned with a torched sugar crust and silky cream foam — dessert in a cup.</p>
+          <div class="card-tag-row">
+            <span class="card-tag">Cold</span>
+            <span class="card-tag">Indulgent</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="dash-card" data-cat="drinks">
+        <div class="card-img-wrap">
+          <img src="src/drink_5.jpg" alt="Bueno Matcha">
+          <div class="card-badge">PHP 210</div>
+        </div>
+        <div class="card-body">
+          <h3>Bueno Matcha</h3>
+          <p>Layered matcha with chocolate dusting and cream — looks stunning, tastes even better.</p>
+          <div class="card-tag-row">
+            <span class="card-tag">Cold</span>
+            <span class="card-tag">Matcha</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="dash-card" data-cat="drinks">
+        <div class="card-img-wrap">
+          <img src="src/drink_6.jpg" alt="Iced Latte">
+        </div>
+        <div class="card-body">
+          <h3>Smooth Iced Latte</h3>
+          <p>Classic espresso over ice and chilled milk. Simple, smooth, and always satisfying.</p>
+          <div class="card-tag-row">
+            <span class="card-tag">Cold</span>
+            <span class="card-tag">Classic</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="dash-card wide" data-cat="drinks">
+        <div class="card-img-wrap tall">
+          <img src="src/drink_option.jpg" alt="Drink Options">
+        </div>
+        <div class="card-body">
+          <h3>More Drink Options</h3>
+          <p>Iced latte or hot latte with latte art — your call. Both crafted with love by our baristas.</p>
+          <div class="card-tag-row">
+            <span class="card-tag">Hot & Cold</span>
+            <span class="card-tag">Your Choice</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── SPECIALS ── -->
+      <div class="dash-card" data-cat="special">
+        <div class="card-img-wrap">
+          <img src="src/special_drink_1.jpg" alt="Strawberry Sweetheart">
+          <div class="card-badge special">Special</div>
+        </div>
+        <div class="card-body">
+          <h3>Strawberry Sweetheart & Latte Rosalinda</h3>
+          <p>Celebrate love in every sip. Refreshing strawberry soda and our signature rose latte — a perfect pair.</p>
+          <div class="card-tag-row">
+            <span class="card-tag">Cold</span>
+            <span class="card-tag">Limited</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="dash-card" data-cat="special">
+        <div class="card-img-wrap">
+          <img src="src/special_drink_2.jpg" alt="Matcha Cove Special">
+          <div class="card-badge special">Special</div>
+        </div>
+        <div class="card-body">
+          <h3>Matcha Cove Special</h3>
+          <p>Our signature layered matcha creation — beautifully crafted layers of cream, matcha, and espresso.</p>
+          <div class="card-tag-row">
+            <span class="card-tag">Cold</span>
+            <span class="card-tag">Signature</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── FOOD ── -->
+      <div class="dash-card" data-cat="food">
+        <div class="card-img-wrap">
+          <img src="src/food_1.jpg" alt="Bolognese Pasta">
+          <div class="card-badge">₱250</div>
+        </div>
+        <div class="card-body">
+          <h3>Bolognese Pasta</h3>
+          <p>Al dente pasta tossed in a rich, slow-simmered tomato and beef bolognese sauce, finished with herbs and parmesan.</p>
+          <div class="card-tag-row">
+            <span class="card-tag">Pasta</span>
+            <span class="card-tag">Hearty</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="dash-card" data-cat="food">
+        <div class="card-img-wrap">
+          <img src="src/food_2.jpg" alt="Cheesy Chicken Carbonara">
+          <div class="card-badge">₱250</div>
+        </div>
+        <div class="card-body">
+          <h3>Cheesy Chicken Carbonara</h3>
+          <p>Tender chicken and pasta coated in a rich carbonara sauce, topped with melted cheese and crispy bacon.</p>
+          <div class="card-tag-row">
+            <span class="card-tag">Pasta</span>
+            <span class="card-tag">Creamy</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="dash-card" data-cat="food">
+        <div class="card-img-wrap">
+          <img src="src/food_3.jpg" alt="Beef Lasagna">
+          <div class="card-badge">₱250</div>
+        </div>
+        <div class="card-body">
+          <h3>Beef Lasagna</h3>
+          <p>Pasta sheets stacked with seasoned beef, rich tomato sauce, and creamy cheese — baked until golden.</p>
+          <div class="card-tag-row">
+            <span class="card-tag">Pasta</span>
+            <span class="card-tag">Baked</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="dash-card" data-cat="food">
+        <div class="card-img-wrap">
+          <img src="src/food_4.jpg" alt="Rice Toppings">
+          <div class="card-badge">₱200</div>
+        </div>
+        <div class="card-body">
+          <h3>Rice Toppings</h3>
+          <p>Choose from Chicken Shawarma, Pork Sisig, or Beef Taco — all served over rice with egg and house sauce.</p>
+          <div class="card-tag-row">
+            <span class="card-tag">Rice Bowl</span>
+            <span class="card-tag">3 Flavors</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="dash-card" data-cat="food">
+        <div class="card-img-wrap">
+          <img src="src/food_5.jpg" alt="Cozy Meal Spread">
+        </div>
+        <div class="card-body">
+          <h3>Made for Cozy Meals</h3>
+          <p>Beef Lasagna, Cheesy Chicken Carbonara, and Bolognese Pasta — our comfort classics, all in one spread.</p>
+          <div class="card-tag-row">
+            <span class="card-tag">Pasta</span>
+            <span class="card-tag">Comfort</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="dash-card" data-cat="food">
+        <div class="card-img-wrap">
+          <img src="src/food_6.jpg" alt="Quesadilla">
+        </div>
+        <div class="card-body">
+          <h3>Golden Quesadilla</h3>
+          <p>Golden, crisp, and made to share. Loaded with fillings and drizzled with our signature house sauce.</p>
+          <div class="card-tag-row">
+            <span class="card-tag">Snack</span>
+            <span class="card-tag">Shareable</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="dash-card wide" data-cat="food">
+        <div class="card-img-wrap tall">
+          <img src="src/food_option.jpg" alt="Food Options">
+        </div>
+        <div class="card-body">
+          <h3>Full Spread</h3>
+          <p>From rice bowls and pastas to quesadillas and sandwiches — there's something for everyone at The Coffee Cove.</p>
+          <div class="card-tag-row">
+            <span class="card-tag">All Day</span>
+            <span class="card-tag">Dine In</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="dash-card" data-cat="gallery">
+        <div class="card-img-wrap">
+          <img src="src/food_quote_1.jpg" alt="Comfort Food">
+        </div>
+        <div class="card-body">
+          <h3>This Might Be Your New Comfort Food</h3>
+          <p>Get ready to dig in — our Bolognese Pasta is the kind of comfort food you never knew you needed.</p>
+          <div class="card-tag-row">
+            <span class="card-tag">Promo</span>
+            <span class="card-tag">Pasta</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="dash-card" data-cat="gallery">
+        <div class="card-img-wrap">
+          <img src="src/food_quote_2.jpg" alt="Hearty Loaded Rice Bowls">
+        </div>
+        <div class="card-body">
+          <h3>Hearty, Loaded & Worth Every Bite</h3>
+          <p>Our rice toppings bowls — packed with flavor, drizzled with sauce, and topped with a sunny-side egg.</p>
+          <div class="card-tag-row">
+            <span class="card-tag">Promo</span>
+            <span class="card-tag">Rice Bowl</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="dash-card" data-cat="gallery">
+        <div class="card-img-wrap">
+          <img src="src/food_quote_3.jpg" alt="Break the Fast With Us">
+        </div>
+        <div class="card-body">
+          <h3>Break the Fast With Us</h3>
+          <p>We're open today! Come dine in and start your day with good food and great coffee.</p>
+          <div class="card-tag-row">
+            <span class="card-tag">Promo</span>
+            <span class="card-tag">All Day</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="dash-card" data-cat="gallery">
+        <div class="card-img-wrap">
+          <img src="src/food_quote_4.jpg" alt="Not Just Coffee">
+        </div>
+        <div class="card-body">
+          <h3>Not Just Coffee... We Serve Good Pasta Too</h3>
+          <p>Beef Lasagna, Bolognese, Carbonara — because great food deserves great coffee beside it.</p>
+          <div class="card-tag-row">
+            <span class="card-tag">Promo</span>
+            <span class="card-tag">Pasta</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-info">
+      <strong>The Coffee Cove</strong>
+      <span>Davao City, SK Complex, 2nd Floor</span>
+      <span>Open Daily · 10:00 AM – 12:00 AM</span>
+      <span>@thecoffeecoveph</span>
+    </div>
+    <span class="footer-copy">© 2026 The Coffee Cove · All rights reserved</span>
+  </footer>
+
+  <script src="TheCoffeeCove.js"></script>
+</body>
+</html>
