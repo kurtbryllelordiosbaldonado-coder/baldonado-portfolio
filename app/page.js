@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import ThemeToggle from "./components/theme-toggle";
 
 // MY PROJECTS
 // - images: screenshots in /public/projects/... (leave [] if you have none yet)
@@ -151,6 +152,7 @@ export default function Home() {
           <a href="#projects">Projects</a>
           <a href="#certifications">Certificates</a>
           <a href="#contact">Contact</a>
+          <ThemeToggle />
         </div>
       </nav>
 

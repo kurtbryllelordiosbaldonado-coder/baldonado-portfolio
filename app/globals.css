@@ -21,6 +21,13 @@ a {
   text-decoration: none;
 }
 
+/* Keep headings bold (Tailwind's reset makes them normal weight) */
+h1,
+h2,
+h3 {
+  font-weight: 700;
+}
+
 /* NAVIGATION */
 
 .navbar {
@@ -680,4 +687,237 @@ a {
   .contact-card {
     padding: 25px 18px;
   }
+}
+
+/* THEME TOGGLE BUTTON */
+
+.nav-links {
+  align-items: center;
+}
+
+.theme-toggle {
+  width: 36px;
+  height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  line-height: 1;
+  color: #facc15;
+  background: #121f34;
+  border: 1px solid #263955;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.theme-toggle:hover {
+  border-color: #60a5fa;
+  transform: rotate(20deg);
+}
+
+/* Dark mode shows the sun (click for light); light mode shows the moon */
+.theme-icon-moon {
+  display: none;
+}
+
+[data-theme="light"] .theme-icon-sun {
+  display: none;
+}
+
+[data-theme="light"] .theme-icon-moon {
+  display: block;
+}
+
+html {
+  color-scheme: dark;
+}
+
+/* ============================================
+   LIGHT MODE
+   Dark mode uses the original colors above.
+   These rules only apply when light mode is on.
+   ============================================ */
+
+[data-theme="light"] {
+  color-scheme: light;
+}
+
+[data-theme="light"] body {
+  background: #ffffff;
+  color: #0f172a;
+}
+
+[data-theme="light"] .theme-toggle {
+  color: #1e3a8a;
+  background: #f1f5f9;
+  border-color: #cbd5e1;
+}
+
+[data-theme="light"] .theme-toggle:hover {
+  border-color: #2563eb;
+}
+
+/* Navigation */
+
+[data-theme="light"] .navbar {
+  background: rgba(255, 255, 255, 0.95);
+  border-bottom-color: #e2e8f0;
+}
+
+[data-theme="light"] .logo {
+  color: #2563eb;
+}
+
+[data-theme="light"] .logo span,
+[data-theme="light"] .section-label,
+[data-theme="light"] .hero h2,
+[data-theme="light"] .project-number,
+[data-theme="light"] .click-project,
+[data-theme="light"] .code-heading span,
+[data-theme="light"] .certificate-info .certificate-date {
+  color: #0891b2;
+}
+
+[data-theme="light"] .nav-links a {
+  color: #334155;
+}
+
+[data-theme="light"] .nav-links a:hover {
+  color: #2563eb;
+}
+
+/* Home */
+
+[data-theme="light"] .hero {
+  background: radial-gradient(
+    circle at 80% 40%,
+    rgba(37, 99, 235, 0.08),
+    transparent 35%
+  );
+}
+
+[data-theme="light"] .hero h1 span,
+[data-theme="light"] .skill-card h3,
+[data-theme="light"] .project-modal h3 {
+  color: #2563eb;
+}
+
+[data-theme="light"] .secondary-btn,
+[data-theme="light"] .github-btn {
+  color: #2563eb;
+  border-color: #2563eb;
+}
+
+[data-theme="light"] .secondary-btn:hover,
+[data-theme="light"] .github-btn:hover {
+  color: white;
+}
+
+/* Headings and body text */
+
+[data-theme="light"] .content-section > h2,
+[data-theme="light"] .project-card,
+[data-theme="light"] .project-modal h2,
+[data-theme="light"] .certificate-info h3,
+[data-theme="light"] .close-modal {
+  color: #0f172a;
+}
+
+[data-theme="light"] .hero-description,
+[data-theme="light"] .section-description,
+[data-theme="light"] .about-card p,
+[data-theme="light"] .skill-card p,
+[data-theme="light"] .project-card p,
+[data-theme="light"] .modal-description,
+[data-theme="light"] .certificate-info p,
+[data-theme="light"] .contact-card p,
+[data-theme="light"] .code-file-name {
+  color: #475569;
+}
+
+/* Cards */
+
+[data-theme="light"] .about-card,
+[data-theme="light"] .skill-card,
+[data-theme="light"] .project-card,
+[data-theme="light"] .certificate-card,
+[data-theme="light"] .contact-card {
+  background: #ffffff;
+  border-color: #e2e8f0;
+  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.06);
+}
+
+[data-theme="light"] .skill-card:hover,
+[data-theme="light"] .project-card:hover {
+  background: #f8fafc;
+  border-color: #2563eb;
+}
+
+[data-theme="light"] .project-tech {
+  color: #1d4ed8;
+  background: #dbeafe;
+}
+
+[data-theme="light"] .project-card-thumb,
+[data-theme="light"] .certificate-image-container {
+  background: #f8fafc;
+  border-color: #e2e8f0;
+}
+
+/* Project popup */
+
+[data-theme="light"] .project-overlay {
+  background: rgba(15, 23, 42, 0.55);
+}
+
+[data-theme="light"] .project-modal {
+  background: #ffffff;
+  border-color: #e2e8f0;
+}
+
+[data-theme="light"] .project-screenshot,
+[data-theme="light"] .screenshot-thumb {
+  background: #f1f5f9;
+  border-color: #e2e8f0;
+}
+
+[data-theme="light"] .screenshot-thumb.active {
+  border-color: #2563eb;
+}
+
+[data-theme="light"] .screenshot-placeholder {
+  color: #64748b;
+  background: #f8fafc;
+  border-color: #cbd5e1;
+}
+
+[data-theme="light"] .code-tab {
+  color: #475569;
+  background: #f1f5f9;
+  border-color: #e2e8f0;
+}
+
+[data-theme="light"] .code-tab:hover {
+  color: #0f172a;
+  border-color: #2563eb;
+}
+
+[data-theme="light"] .code-tab.active {
+  color: white;
+  background: #2563eb;
+  border-color: #2563eb;
+}
+
+[data-theme="light"] .code-preview {
+  color: #1e293b;
+  background: #f8fafc;
+  border-color: #e2e8f0;
+}
+
+/* Footer */
+
+[data-theme="light"] .footer {
+  background: #f8fafc;
+  border-top-color: #e2e8f0;
 }
